@@ -1,0 +1,72 @@
+# Binarios compilados
+bin/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Archivos de prueba compilados
+*.test
+
+# Archivos de cobertura de tests
+*.out
+*.prof
+coverage.html
+coverage.txt
+
+# Archivos de entorno
+.env
+.env.local
+.env.*.local
+
+# Directorios de dependencias (si se usa vendor)
+# vendor/
+
+# Archivos del IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Archivos temporales
+tmp/
+temp/
+*.tmp
+
+# Archivos de debug
+debug
+__debug_bin
+
+# Archivos generados por go generate
+# (descomenta si aplica)
+# *_gen.go
+
+# Archivos de cache de Go
+go.work
+go.work.sum
+
+# Archivos de protobuf generados (opcional)
+# *.pb.go
+
+# Docker
+docker-compose.override.yml
+
+# Certificados y claves privadas
+*.pem
+*.key
+*.crt
+
+# Base de datos local
+*.db
+*.sqlite
+*.sqlite3

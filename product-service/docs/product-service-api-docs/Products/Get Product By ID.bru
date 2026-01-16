@@ -1,0 +1,20 @@
+meta {
+  name: Get Product By ID
+  type: http
+  seq: 4
+}
+
+get {
+  url: http://localhost:8080/api/v1/products/:id
+  body: none
+  auth: inherit
+}
+
+params:path {
+  id: 5e561679-128f-4d18-ba7d-b4fe4cd27cd0
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

@@ -1,0 +1,20 @@
+meta {
+  name: Delete Category
+  type: http
+  seq: 2
+}
+
+delete {
+  url: http://localhost:8080/api/v1/categories/:id
+  body: none
+  auth: inherit
+}
+
+params:path {
+  id: 1
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
